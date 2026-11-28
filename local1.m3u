@@ -152,7 +152,7 @@ https://api.viulk.xyz/api/m3u/Ch018.mpd|User-Agent=viu
 #KODIPROP:mimetype=application/dash+xml
 https://api.viulk.xyz/api/m3u/Ch019.mpd|User-Agent=viu
 
-#EXTINF:-1 tvg-id="20" tvg-name="ThePapare 3" tvg-logo="https://api3.viu.lk/api/client/v1/global/images/816294?accessKey=WkVjNWNscFhORDBLCg==" catchup="shift" catchup-days="3" catchup-source="https://api.viulk.xyz/api/m3u/Ch020.mpd?begin=${start}&end=${end}" group-title="Sports",ThePapare 3
+#EXTINF:-1 tvg-id="20" tvg-name="ThePapare 3" tvg-logo="" catchup="shift" catchup-days="3" catchup-source="https://api.viulk.xyz/api/m3u/Ch020.mpd?begin=${start}&end=${end}" group-title="Local", Supreme TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
